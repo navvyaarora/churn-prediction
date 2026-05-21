@@ -1,0 +1,17 @@
+CHURN PREDICTION MODEL REPORT
+=============================================
+
+Total customers scored:  6,000
+High-risk (churn prob > 0.6):  1,283 (21.4%)
+Gradient Boosting AUC-ROC:  0.7015
+Logistic Regression AUC-ROC: 0.6907
+
+Classification Report (Gradient Boosting):
+              precision    recall  f1-score   support
+
+    Retained       0.69      0.71      0.70      3415
+     Churned       0.60      0.58      0.59      2585
+
+    accuracy                           0.65      6000
+   macro avg       0.64      0.64      0.64      6000
+weighted avg       0.65      0.65      0.65      6000
